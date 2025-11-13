@@ -1,4 +1,4 @@
-FROM openjdk:17-slim
+FROM openjdk:17-jre-slim
 WORKDIR /app
 COPY HelloWorld.java .
 RUN javac HelloWorld.java
